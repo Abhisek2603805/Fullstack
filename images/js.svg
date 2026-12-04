@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img">
+  <rect width="600" height="360" fill="#fff6cf"/>
+  <circle cx="480" cy="80" r="110" fill="#c99a00" opacity="0.35"/>
+  <circle cx="90" cy="320" r="130" fill="#f0c929" opacity="0.35"/>
+  <rect x="150" y="90" width="300" height="180" rx="14" fill="#ffffff"/>
+  <rect x="150" y="90" width="300" height="30" rx="14" fill="#c99a00"/>
+  <circle cx="170" cy="105" r="5" fill="#fff"/><circle cx="188" cy="105" r="5" fill="#fff"/><circle cx="206" cy="105" r="5" fill="#fff"/>
+  <text x="300" y="205" font-family="Consolas, monospace" font-size="54" font-weight="700" text-anchor="middle" fill="#c99a00">JS</text>
+  <rect x="180" y="235" width="120" height="8" rx="4" fill="#f0c929"/>
+  <rect x="180" y="252" width="200" height="8" rx="4" fill="#d9dde8"/>
+</svg>

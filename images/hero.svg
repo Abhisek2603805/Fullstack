@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img">
+  <rect width="800" height="400" fill="#1f3a5f"/>
+  <circle cx="650" cy="90" r="140" fill="#2f5d94" opacity="0.6"/>
+  <circle cx="120" cy="380" r="170" fill="#2f5d94" opacity="0.5"/>
+  <rect x="240" y="110" width="320" height="190" rx="12" fill="#f4f7fb"/>
+  <rect x="256" y="126" width="288" height="140" rx="6" fill="#1f3a5f"/>
+  <text x="272" y="162" font-family="Consolas, monospace" font-size="18" fill="#7fd1ff">&lt;h1&gt;Learn.&lt;/h1&gt;</text>
+  <text x="272" y="192" font-family="Consolas, monospace" font-size="18" fill="#ffd166">nav { display: flex; }</text>
+  <text x="272" y="222" font-family="Consolas, monospace" font-size="18" fill="#9be58f">.grid { gap: 1rem; }</text>
+  <rect x="180" y="300" width="440" height="14" rx="7" fill="#c9d3e3"/>
+  <rect x="140" y="90" width="70" height="90" rx="6" fill="#ffd166"/>
+  <rect x="150" y="105" width="50" height="6" fill="#1f3a5f"/><rect x="150" y="120" width="40" height="6" fill="#1f3a5f"/>
+  <rect x="590" y="140" width="60" height="80" rx="6" fill="#ef6f6c"/>
+</svg>
